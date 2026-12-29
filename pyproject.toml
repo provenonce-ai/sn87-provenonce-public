@@ -21,7 +21,7 @@ sn87-miner = "sn87_provenonce.miner_node.launcher:main"
 transport = [
   "bittensor==11.1.0",
   "starlette==1.7.0",
-  "uvicorn==0.54.0",
+  "uvicorn==0.58.0",
   "valkey==6.1.1",
   "httpx==0.28.1",
 ]
